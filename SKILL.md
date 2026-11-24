@@ -2,7 +2,7 @@
 name: folkin-unified-table-language
 description: Write, read, revise, and organize Unified Table Language (UTL), and design or adapt personal and professional frames for FRAME by Folkin. Use for notebooks, Tags, Props, Relations, Focus, Actions, settings, Loops, and frame-specific Tools.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Folkin.io"
 ---
 
@@ -49,6 +49,10 @@ For mechanics, identify the selected Micro Loop and relevant Tool procedures. Di
 - The Meta Loop remains active throughout play. Macro phases occur within the fiction; a Macro Reflection is different from an offgame reflection break.
 - Prepare situations, pressures, and people who can respond to player choices. Leave room for the frame to develop through play.
 
+## License and publication
+
+Read [FRAME license and publication](references/license.md) when preparing material for public sharing, publication, sale, courses, or services, or answering questions about permissions, marks, software, or certification. Follow the Folkin Frame License, version 1.1, for uses relying on its permissions. Keep its system-use permissions separate from rights to redistribute this skill package. The short Folkin.io credit above does not replace the full notice and Designed in Frame mark where the license requires them. Preserve the distinction between independent work and official Folkin publications.
+
 ## Source and local choices
 
 The bundled references summarize the book identified in [Sources](references/sources.md). Use them as the default for what this skill calls the book's rules. Clearly identify a supplied local variant or a newly proposed rule. An explicit local choice governs that frame without becoming a universal FRAME rule.
@@ -60,3 +64,4 @@ If a supplied source conflicts with a bundled rule, describe the specific differ
 Deliver the requested artifact, not only advice about creating it. For a full frame, include enough setup, fictional material, procedures, and Leader guidance for someone else to begin play. Scale detail to the intended session and audience; avoid filling a template with irrelevant fields.
 
 Before delivery, check UTL parentage and states, the perspective of Relations, consistency of Focus, the actual selected Loops, and every Tool value or Action outcome used. Check that a phase has a way forward and that a proposed ending does not depend on one prescribed player choice. State any assumptions or unresolved decisions that materially affect use. Do not claim a frame has been playtested merely because its text has been reviewed.
+

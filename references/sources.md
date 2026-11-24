@@ -15,6 +15,10 @@ These references summarize **FRAME – Personal and Professional Table Roleplay*
 
 The package contains concise rule summaries and original examples. The full book PDF, complete genre Resources catalogs, and the procedures for other book Tools are not included. Only Health 1d6 has a complete bundled book-Tool procedure. Using the skill does not require access to the publisher's files.
 
+## License
+
+For system-use permissions and publication requirements, see [FRAME license and publication](license.md). This distinguishes the Folkin Frame License, version 1.1, from redistribution rights in this skill package.
+
 ## Reading the references
 
 - **Notebook:** the term follows the book's definition on p. 23.
@@ -31,3 +35,4 @@ The files under `examples/` contain original illustrative material. Their charac
 Distinguish book rules, user-selected local adaptations, and newly proposed material when using this package.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+

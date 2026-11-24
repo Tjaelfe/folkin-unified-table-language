@@ -19,6 +19,7 @@ FILES = [
     "references/tools.md",
     "references/safety.md",
     "references/sources.md",
+    "references/license.md",
     "examples/notebook.md",
     "examples/the-last-ferry.md",
     "examples/shared-supplies.md",
@@ -118,3 +119,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
