@@ -43,9 +43,9 @@ The full book and genre Resources catalogs are not included. Other book Tools ne
 
 ### Try it
 
-Where an AI application supports folder-based skills, the skill entry point is the `SKILL.md` in this folder, with its references and examples alongside it. Installation steps depend on the application and have not yet been verified for this prototype. Merely attaching one file is not evidence of a native installation.
+Where an AI application supports folder-based skills, the skill entry point is the `SKILL.md` in this folder, with its references and examples alongside it. Installation steps depend on the application. Attaching the combined Markdown edition uses it as a reference document rather than installing a native skill.
 
-The combined Markdown edition contains the same instructions, references, and examples for use as a single reference attachment. Ask the assistant to use it for the requested task. The application's handling of long attachments and instructions still needs to be checked in actual use.
+The combined Markdown edition contains the same instructions, references, and examples for use as a single reference attachment. Ask the assistant to use it for the requested task. Support for long attachments varies by application.
 
 Example requests:
 
@@ -57,17 +57,10 @@ Example requests:
 
 > Create a pedagogical frame about making room for each other's ideas. Distinguish the group's purpose from the characters' Focus.
 
-### Maintenance
+### Status
 
-Edit `SKILL.md`, the relevant reference, or the example directly. Keep the source book and local adaptations distinct, preserve notebook terminology, and retain Folkin.io attribution. Increase `metadata.version` in `SKILL.md` when preparing a new version.
+Version 0.1.0 is a review draft. Installation in specific AI applications and actual playtesting have not been verified. The package does not specify a redistribution license.
 
-Run `python3 scripts/package.py` to check the package and generate a ZIP and a combined Markdown edition under `dist/`. Only skill content is included; development notes and packaging scripts are excluded from the skill ZIP. These generated files are not committed to the source repository.
-
-### Review status
-
-This is a reviewable first version. Platform installation, user trials, actual playtesting, and final publication terms are not claimed complete. No distribution license has been assigned by this prototype.
-
-For release preparation, review the examples and depth of the references, test representative requests in the intended AI applications, and set the terms covering the package. The existing local alternative license draft has not been adopted automatically.
 
 ---
 
@@ -128,13 +121,14 @@ Deliver the requested artifact, not only advice about creating it. For a full fr
 
 Before delivery, check UTL parentage and states, the perspective of Relations, consistency of Focus, the actual selected Loops, and every Tool value or Action outcome used. Check that a phase has a way forward and that a proposed ending does not depend on one prescribed player choice. State any assumptions or unresolved decisions that materially affect use. Do not claim a frame has been playtested merely because its text has been reviewed.
 
+
 ---
 
 <a id="references-utl-md"></a>
 
 ## Unified Table Language
 
-Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50. See [Sources](#references-sources-md) for edition and editorial distinctions.
+Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50. See [Sources](#references-sources-md) for the edition and scope.
 
 ### Entries and attachment
 
@@ -245,9 +239,10 @@ The book uses `roll +/- #` as a generic trigger ending. Where writing for the 1d
 
 A shared notebook can record group circumstances, assets, Relations, and Focus alongside individual character notebooks. A shared reputation can matter when the group is recognized; it does not automatically give every member the same skills. Access to a shared Prop follows its location and the fiction. A group Relation can differ from an individual's Relation to the same person.
 
-This is an application of the project's working text on a shared group record. It does not establish a new official notebook type, universal party bonus, or required group sheet.
+Shared notebooks are presented here as an application of UTL. They do not establish a new official notebook type, universal party bonus, or required group sheet.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+
 
 ---
 
@@ -328,6 +323,7 @@ Look for mechanical additions without a clear job, missing procedures, and prepa
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
 
+
 ---
 
 <a id="references-meta-macro-md"></a>
@@ -395,6 +391,7 @@ The following lists summarize the book's phase sets. They do not mean that each 
 For a custom Macro Loop, identify the activity the characters return to, choose the few phases that sustain it, describe the transitions and return paths, and run a likely situation through the pattern. Keep scene preparation responsive: players should have meaningful approaches, and refusal or failure must leave a way for play to continue.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+
 
 ---
 
@@ -464,6 +461,7 @@ Worked checks: on 2d8, natural 2 and 5 with net +2 gives 9, Trade. On 2d6, natur
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
 
+
 ---
 
 <a id="references-tools-md"></a>
@@ -525,6 +523,7 @@ The Leader decides what rest, treatment, or healing restores according to the fi
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
 
+
 ---
 
 <a id="references-safety-md"></a>
@@ -551,21 +550,14 @@ Match preparation to the people, purpose, trust, age, and professional relations
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
 
+
 ---
 
 <a id="references-sources-md"></a>
 
-## Sources and Status
+## Sources and Scope
 
-Version: 0.1.0, review draft, 15 November 2026. This package is a newly written working summary and original examples for review. It is not a replacement edition of the book or an assertion that the prototype has been approved or playtested.
-
-### Primary book
-
-**FRAME – Personal and Professional Table Roleplay**, Folkin, 2026. Source file: `FRAME - Personal and Professional Table Roleplay - A5 bogblok - v1o1.pdf`, 580 PDF pages, export 5 November 2026.
-
-SHA-256: `72eabe32ba355aeab7d8f149041561f5e245d03347cf1f43a67c6fc67a4864e2`.
-
-Page references here are printed book pages. The source PDF has 14 pages before printed page 1; printed page 42 is PDF page 56. This identifies the source; using the skill does not require the PDF or access to the publisher's working folders.
+These references summarize **FRAME – Personal and Professional Table Roleplay**, Folkin, 2026, using the 580-page edition exported on 5 November 2026. Page references are printed book pages.
 
 | Reference | Book basis |
 | --- | --- |
@@ -576,33 +568,27 @@ Page references here are printed book pages. The source PDF has 14 pages before 
 | Tools | pp. 276–277 and 341–343; only Health 1d6 has a complete bundled book-Tool procedure. |
 | Safety | pp. 156–157. |
 
-Relevant diagram details on printed pp. 42 and 107 were also visually checked against the PDF during authoring. Summaries omit some detail from the book and should not be described as the complete book reference.
+### Scope
 
-### Working materials used
+The package contains concise rule summaries and original examples. The full book PDF, complete genre Resources catalogs, and the procedures for other book Tools are not included. Only Health 1d6 has a complete bundled book-Tool procedure. Using the skill does not require access to the publisher's files.
 
-The publisher's earlier architecture proposal supplied the UTL-first architecture, support for arbitrary user-defined Tools, source separation, and realistic evaluation scenarios. It is a development proposal, not a rule authority or a runtime dependency.
+### Reading the references
 
-Project texts on Notes, Nested, frame design, Tag Trees, tensions, NPCs, shared group records, the genre Resources, and extended play examples informed the scope and presentation. Their presence does not make every draft a current book rule. The full genre catalogs, private feedback, and book PDF are not bundled.
+- **Notebook:** the term follows the book's definition on p. 23.
+- **Nested Notes:** Notes appear on separate indented lines beneath a nested Prop, following p. 42.
+- **1d6 rerolls:** p. 107 permits one optional reroll with a relevant Tag and requires keeping the new result. The permission is not restricted to an initial 1.
+- **Natural extremes:** use the dedicated Micro Loop procedures and pp. 274–275 for Dire and Shine.
+- **Health:** use pp. 342–343 for Face Death, Trade consequences, combined applicable Reduction, and the minimum of 1 damage from an incoming damaging hit.
+- **Tag Trees:** breadth does not introduce prerequisites or automatic progression.
 
-The shared-notebook section adapts a working manuscript on group records as an application of UTL. It does not claim a separately published new Tool. Notebook examples keep Tags concise, while the current book's glossary permits Notes attached to Tags. Older example-specific editorial preferences are not presented as universal rules.
+### Examples and adaptations
 
-### Reconciled differences
+The files under `examples/` contain original illustrative material. Their characters, settings, timings, and local rules are proposals, not additional official FRAME rules, and have not been playtested. Shared notebooks are presented as an application of UTL, not a new official notebook type or a universal party bonus.
 
-- **Notebook:** the current book explicitly defines Notebook on p. 23. The earlier architecture proposal uses an obsolete name for that record; this package uses notebook throughout.
-- **Nested Notes:** the current book, p. 42, puts Notes on separate lines under a nested Prop. The older standalone Nested manuscript and architecture proposal kept them on the same line. New examples follow the current book.
-- **1d6 rerolls:** the current dedicated procedure, p. 107, allows one optional reroll with a relevant Tag and requires keeping the new result. Some older drafts restrict rerolls to a 1. This package follows p. 107 and does not apply that older restriction.
-- **Natural extremes:** dedicated loop procedures and pp. 274–275 distinguish natural Dire and Shine. Older dramatic descriptions must not be used to infer different outcome boundaries or more frequent extremes for larger two-dice loops.
-- **Health:** pp. 342–343 now state the selected Micro Loop for Face Death, a narrative Trade consequence, combined applicable Reduction, and at least 1 damage getting through. Do not restore the older contradictory fire-immunity example from the architecture proposal.
-- **Tag Trees:** the later design text concerns selecting meaningful choices for a setting. Earlier drafts are not a basis for importing a progression tree or prerequisites.
-- **Missing historical references:** the earlier beta-PDF path and `Bogindhold/Tools/Spell-Levels.md` named in the architecture proposal are not runtime dependencies. Bracket values are summarized from the current book rather than that missing supplement.
-
-### New examples and publication
-
-All files under `examples/` are newly written illustrative material for this prototype. Their people, places, time estimates, and local rules are proposals, not additional official FRAME rules. A proposed frame can be runnable while remaining unplaytested.
-
-The prototype does not assign a publication or redistribution license. The project's alternative license draft was not adopted as the package's terms. Folkin's final distribution terms and platform-specific installation checks remain work for release preparation. The skill and its outputs must always visibly credit Folkin.io. The GitHub repository holds the development version; website publication and platform installation are separate steps.
+Distinguish book rules, user-selected local adaptations, and newly proposed material when using this package.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+
 
 ---
 
@@ -639,6 +625,7 @@ The draft adds proposed characterization through Tags; it preserves the sender a
 If the lamp is taken out of the toolbox and recorded separately, move it to `+Inspection Lamp: A bright light on a flexible lead.` Remove its nested entry from the toolbox. Its description and any later Tags or Notes travel with it.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+
 
 ---
 
@@ -758,6 +745,7 @@ For example, Mara can attempt to restore the cable while Sol anchors the line. E
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
 
+
 ---
 
 <a id="examples-shared-supplies-md"></a>
@@ -798,3 +786,4 @@ Suppose the group searches an abandoned shelter for food. The Leader judges the 
 If a user supplies only `-Supplies: 3`, the assistant cannot assume this procedure. If they instead define a value reduced every day, follow that trigger rather than converting it to stages. When two active Tools use separate values, keep their triggers, storage, and consequences distinct unless the frame explicitly connects them.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
+

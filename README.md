@@ -29,9 +29,9 @@ The full book and genre Resources catalogs are not included. Other book Tools ne
 
 ## Try it
 
-Where an AI application supports folder-based skills, the skill entry point is the `SKILL.md` in this folder, with its references and examples alongside it. Installation steps depend on the application and have not yet been verified for this prototype. Merely attaching one file is not evidence of a native installation.
+Where an AI application supports folder-based skills, the skill entry point is the `SKILL.md` in this folder, with its references and examples alongside it. Installation steps depend on the application. Attaching the combined Markdown edition uses it as a reference document rather than installing a native skill.
 
-The combined Markdown edition contains the same instructions, references, and examples for use as a single reference attachment. Ask the assistant to use it for the requested task. The application's handling of long attachments and instructions still needs to be checked in actual use.
+The combined Markdown edition contains the same instructions, references, and examples for use as a single reference attachment. Ask the assistant to use it for the requested task. Support for long attachments varies by application.
 
 Example requests:
 
@@ -43,14 +43,6 @@ Example requests:
 
 > Create a pedagogical frame about making room for each other's ideas. Distinguish the group's purpose from the characters' Focus.
 
-## Maintenance
+## Status
 
-Edit `SKILL.md`, the relevant reference, or the example directly. Keep the source book and local adaptations distinct, preserve notebook terminology, and retain Folkin.io attribution. Increase `metadata.version` in `SKILL.md` when preparing a new version.
-
-Run `python3 scripts/package.py` to check the package and generate a ZIP and a combined Markdown edition under `dist/`. Only skill content is included; development notes and packaging scripts are excluded from the skill ZIP. These generated files are not committed to the source repository.
-
-## Review status
-
-This is a reviewable first version. Platform installation, user trials, actual playtesting, and final publication terms are not claimed complete. No distribution license has been assigned by this prototype.
-
-For release preparation, review the examples and depth of the references, test representative requests in the intended AI applications, and set the terms covering the package. The existing local alternative license draft has not been adopted automatically.
+Version 0.1.0 is a review draft. Installation in specific AI applications and actual playtesting have not been verified. The package does not specify a redistribution license.

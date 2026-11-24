@@ -1,6 +1,6 @@
 # Unified Table Language
 
-Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50. See [Sources](sources.md) for edition and editorial distinctions.
+Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50. See [Sources](sources.md) for the edition and scope.
 
 ## Entries and attachment
 
@@ -111,6 +111,6 @@ The book uses `roll +/- #` as a generic trigger ending. Where writing for the 1d
 
 A shared notebook can record group circumstances, assets, Relations, and Focus alongside individual character notebooks. A shared reputation can matter when the group is recognized; it does not automatically give every member the same skills. Access to a shared Prop follows its location and the fiction. A group Relation can differ from an individual's Relation to the same person.
 
-This is an application of the project's working text on a shared group record. It does not establish a new official notebook type, universal party bonus, or required group sheet.
+Shared notebooks are presented here as an application of UTL. They do not establish a new official notebook type, universal party bonus, or required group sheet.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).
