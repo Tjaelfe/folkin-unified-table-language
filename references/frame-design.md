@@ -47,7 +47,7 @@ Use only the kinds needed. Offer pressures and possible consequences rather than
 
 Identify the activities characters are likely to undertake, including ordinary work and relationships as well as conflict. Gather or write Tags that support those activities, adapt the choices to the setting, and try a few plausible character concepts to find gaps or irrelevant abundance.
 
-An **open** tree permits proposed additions that fit and receive the Leader's agreement. A **locked** tree limits choices to the supplied collection. State which is used. Tags at different breadths are separate choices, with no prerequisite or automatic acquisition rule.
+The Leader decides whether a Tag Tree is open or locked. An **open** tree permits proposed additions that fit the setting and receive the Leader's approval. A **locked** tree limits choices to the supplied collection. State which is used. Tags at different breadths are separate choices, with no prerequisite or automatic acquisition rule.
 
 Provide descriptions in a Tag Tree to explain the choices. In the resulting character notebooks, record the selected Tags themselves. The book's Resources collections can inspire choices when the user supplies them, but this package does not contain or claim to reproduce the complete catalogs. Any new collection made for the task is proposed material.
 

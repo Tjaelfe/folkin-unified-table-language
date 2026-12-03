@@ -1,6 +1,6 @@
 # Unified Table Language
 
-Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50. See [Sources](sources.md) for the edition and scope.
+Source: the book's Word Definitions, pp. 22–24, and UTL chapter, pp. 31–50, and the Party Notebook Tool, pp. 376–377. See [Sources](sources.md) for edition and editorial distinctions.
 
 ## Entries and attachment
 
@@ -35,7 +35,9 @@ Use indentation to show attachment. For readable plain-text output, keep an entr
 
 ## Tags and breadth
 
-Use concrete qualities and capabilities that can matter in play. Tags may help, hinder, establish a possibility, or have no mechanical effect in the current situation. The Leader decides which Tags apply under the selected Micro Loop.
+Use concrete qualities and capabilities that can matter in play. Tags may help, hinder, establish a possibility, or have no mechanical effect in the current situation. In the Micro Loop the player explains which Tags are relevant, and the Leader considers which might count negatively or suggests others. The Leader holds final authority over which Tags a frame permits: players may create their own, or a predefined Tag Tree may guide them.
+
+Tags change through play. They can be earned or assigned, typically after key story events or a Dire or Shine. Unequal Tag counts between characters are by design.
 
 Separate levels of breadth with `|`: General, Domain, Niche. For example, `#Craft`, `#Craft|Woodworking`, and `#Craft|Woodworking|Boatbuilding` are three separate choices. A narrower Tag does not require or grant the broader Tags.
 
@@ -51,9 +53,9 @@ Props can be belongings, shared resources, places, equipment, spells, or other a
 
 Use `±` for a contained Prop and `-` for supporting information. A rope inside a case is a Prop; the case's carrying restriction is a Note. When the rope is recorded separately, change its marker to `+` and preserve its description, Tags, and Notes. Moving it does not duplicate it.
 
-The current book places a nested Prop's Notes on separate indented lines. Older material may keep them on the same line. Read such material without losing attachment; use the current structure for new output.
+The book places a nested Prop's Notes on separate lines, indented beneath that nested Prop. If supplied material keeps them on the same line, read it without losing attachment, and use the book's structure for new output.
 
-Books may also record spells or recipes as Notes in existing material. Do not convert every such Note into a Prop automatically. When asked to standardize independent contained Props, use `±` and preserve their information.
+A spellbook or recipe book may hold its workings or recipes as Notes beneath the book, or as nested Props. Do not convert every such Note into a Prop automatically. When asked to standardize independent contained Props, use `±` and preserve their information.
 
 Mechanical values are contextual. `-Damage: 2`, `-Protection: 3`, and `-Reduction: 3` do not by themselves select a Tool or guarantee identical mechanics. A Prop can be useful without any numerical values.
 
@@ -61,7 +63,7 @@ Mechanical values are contextual. `-Damage: 2`, `-Protection: 3`, and `-Reductio
 
 A value in brackets follows the entry's name, for example `+Working [2]` or `+Working [X]`. It may express a cost, level, or another frame-defined value. Its meaning comes from the frame or selected Tool. It is not automatically damage, a spell slot, or an attribute bonus.
 
-Determine X before calculating an effect that depends on it. Follow the entry's definition of what varies. If it supplies no measure, the Leader and player agree on X from the intended effect where the selected procedure allows this. Do not silently make every aspect of an effect scale with X. Keep an explicitly supplied combined value such as `[1 / X]` and obtain its definition when its use matters.
+`[X]` marks a variable value. The frame or selected Tool defines what it means and how it is used. If neither defines it, say so and label any measure you propose as a local proposal. Do not silently make every aspect of an effect scale with X. Keep an explicitly supplied combined value such as `[1 / X]` and obtain its definition when its use matters.
 
 `#?`, `#Magic|?`, and `@?: Someone has been leaving food at my door.` preserve uncertainty. Do not replace the unknown part with invented established knowledge during transcription or review.
 
@@ -107,10 +109,15 @@ An Action may be Auto only and require no roll. If an outcome is not specified, 
 
 The book uses `roll +/- #` as a generic trigger ending. Where writing for the 1d6 loop, explain its actual one-reroll procedure rather than turning Tags into numerical modifiers. A proposed Action must fit its frame's actual loop.
 
-## Shared notebooks
+## Party Notebook
 
-A shared notebook can record group circumstances, assets, Relations, and Focus alongside individual character notebooks. A shared reputation can matter when the group is recognized; it does not automatically give every member the same skills. Access to a shared Prop follows its location and the fiction. A group Relation can differ from an individual's Relation to the same person.
+The book's Party Notebook Tool, pp. 376–377, records what a group shares through UTL, alongside the individual character notebooks. The group creates it together and records shared Tags, Props, Relations, Focus, and selected Actions with the usual symbols.
 
-Shared notebooks are presented here as an application of UTL. They do not establish a new official notebook type, universal party bonus, or required group sheet.
+- A shared Tag, such as a reputation, does not give every member the same personal abilities. A reputation may matter when the group or its members are recognized.
+- A shared Prop must be available in the fiction for a character to use it.
+- A group Relation is written from the group's shared point of view. An individual can record a different perspective in their own notebook.
+- Characters can share a Focus for different reasons. When it is resolved, replace `=` with `≠`, record briefly how it ended, and the group may agree on a new one.
+
+Like other Tools, the Party Notebook is optional and used only when selected for the frame.
 
 Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io).

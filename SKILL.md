@@ -2,7 +2,7 @@
 name: folkin-unified-table-language
 description: Write, read, revise, and organize Unified Table Language (UTL), and design or adapt personal and professional frames for FRAME by Folkin. Use for notebooks, Tags, Props, Relations, Focus, Actions, settings, Loops, and frame-specific Tools.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   author: "Folkin.io"
 ---
 

@@ -1,0 +1,54 @@
+name: Build downloads
+
+# Every change on main rebuilds the downloads from the source files, so the
+# Folkin.io page always serves the current skill. The page links to
+#   releases/latest/download/folkin-unified-table-language.zip
+#   releases/latest/download/folkin-unified-table-language-combined.md
+# The release for the version in SKILL.md is replaced on each run. Releases
+# for earlier versions stay untouched.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check and package
+        run: python3 scripts/package.py
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=folkin-unified-table-language
+          version=$(sed -n 's/^  version: "\([0-9.]*\)"$/\1/p' SKILL.md)
+          tag="v$version"
+          cp "dist/$name-$tag.zip" "dist/$name.zip"
+          cp "dist/$name-$tag-combined.md" "dist/$name-combined.md"
+          gh release delete "$tag" --cleanup-tag --yes || true
+          gh release create "$tag" \
+            --target "$GITHUB_SHA" \
+            --title "$name $tag" \
+            --notes "Built automatically from commit $GITHUB_SHA. Based on FRAME and Unified Table Language by [Folkin.io](https://folkin.io)." \
+            --latest \
+            "dist/$name.zip" \
+            "dist/$name-combined.md" \
+            "dist/$name-$tag.zip" \
+            "dist/$name-$tag-combined.md"

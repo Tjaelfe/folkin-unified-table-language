@@ -2,7 +2,7 @@
 
 *An AI skill for writing UTL and creating your own frames for table roleplay.*
 
-By [Folkin.io](https://folkin.io) · Version 0.1.1 · Review draft · 24 November 2026
+By [Folkin.io](https://folkin.io) · Version 0.1.2 · Review draft · 3 December 2026
 
 Write Unified Table Language and create or adapt frames for FRAME by Folkin. The skill supports personal and professional play, existing material, and user-defined Tools. The instructions are in English; ask the assistant to work in Danish or another language.
 
@@ -36,7 +36,7 @@ That system license does not automatically license every downloadable file. This
 
 ## Try it
 
-Download the [skill ZIP](https://github.com/Tjaelfe/folkin-unified-table-language/raw/refs/heads/main/downloads/v0.1.1/folkin-unified-table-language-v0.1.1.zip) or [combined Markdown edition](https://github.com/Tjaelfe/folkin-unified-table-language/blob/main/downloads/v0.1.1/folkin-unified-table-language-v0.1.1-combined.md).
+Download the [skill ZIP](https://github.com/Tjaelfe/folkin-unified-table-language/releases/latest/download/folkin-unified-table-language.zip) or [combined Markdown edition](https://github.com/Tjaelfe/folkin-unified-table-language/releases/latest/download/folkin-unified-table-language-combined.md).
 
 Where an AI application supports folder-based skills, the skill entry point is the `SKILL.md` in this folder, with its references and examples alongside it. Installation steps depend on the application. Attaching the combined Markdown edition uses it as a reference document rather than installing a native skill.
 
@@ -54,5 +54,5 @@ Example requests:
 
 ## Status
 
-Version 0.1.1 is a review draft. Installation in specific AI applications and actual playtesting have not been verified.
+Version 0.1.2 is a review draft. Installation in specific AI applications and actual playtesting have not been verified.
 

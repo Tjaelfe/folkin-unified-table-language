@@ -38,23 +38,23 @@ Roll one d6 without a numerical Tag modifier:
 | 5 | Positive |
 | 6 | Shine |
 
-With one relevant Tag accepted by the Leader, the player **may reroll once and must keep the new result**. The current procedure on p. 107 does not restrict this permission to an initial 1. More Tags do not grant more rerolls. There is no Dire. A 6 on the permitted reroll is Shine.
+With one relevant Tag accepted by the Leader, the player **may reroll once and must keep the new result**. The procedure on p. 107 does not restrict this permission to an initial 1, although the book's example on p. 106 shows a reroll after a 1. More Tags do not grant more rerolls. There is no Dire. A 6 on the permitted reroll is Shine.
 
-For example, an initial 3 is Trade. The player may keep it or use the relevant Tag to reroll. If the reroll is 2, the final outcome is Negative; the player cannot keep the earlier 3 instead. Older examples showing a reroll of 1 do not establish an only-on-1 restriction.
+For example, an initial 3 is Trade. The player may keep it or use the relevant Tag to reroll. If the reroll is 2, the final outcome is Negative; the player cannot keep the earlier 3 instead.
 
 ## Outcomes and Stances
 
-Positive achieves the intended act. Trade achieves it with a cost, complication, hard choice, or reduced effect. Negative fails or creates an unwanted result. Shine exceeds the intended success. Dire substantially worsens the situation. Use the chosen Action's details when one applies.
+Positive achieves the intended act. Trade achieves it with a cost, complication, hard choice, or reduced effect. Negative fails or creates an unwanted result. Shine exceeds the intended success: greater effect, longer duration, a larger amount, less time spent, or useful assistance. Dire substantially worsens the situation. Use the chosen Action's details when one applies.
 
 Pre-Stance can be In Front, where the Leader prompts a reaction, or Behind, where players take initiative. In the modifier-loop diagrams, Post-Stance is In Front, Beside, or Behind: the Leader, both together, or the player describes the consequence. Stance allocates description and initiative; it does not change the outcome category.
 
-Make consequences concrete and consistent with the act, available means, relevant Tags, and established stakes. A Dire or Shine is not by itself a rule granting a permanent new Tag. Record a lasting change when the fiction establishes one.
+Make consequences concrete and consistent with the act, available means, relevant Tags, and established stakes. Dire and Shine are typical moments for earning a Tag (p. 36), but they do not grant one automatically. Record a lasting change when the fiction establishes one.
 
 ## Choosing or designing a loop
 
-2d6 makes individual Tags more influential than the larger two-dice loops. 2d8 and 2d10 make smaller shifts per Tag and have rarer natural extremes. 1d20 has equally likely faces and natural Dire and Shine each occur on 1 in 20 rolls. 1d6 offers a short procedure with one relevant Tag and one optional reroll.
+2d6 makes individual Tags more influential than the larger two-dice loops. 2d8 and 2d10 make smaller shifts per Tag and have rarer natural extremes. 1d20 has equally likely faces, less influence from individual Tags, and more frequent natural Dire and Shine than the two-dice loops: each occurs on 1 in 20 rolls. 1d6 offers a short procedure with one relevant Tag and one optional reroll.
 
-Do not describe 2d8 or 2d10 as automatically producing more frequent natural extremes than 2d6. Natural Dire and Shine each occur on 1 in 36, 64, and 100 rolls respectively. Genre and dramatic stakes also depend on the situations, Macro Loop, and consequences.
+Do not describe 2d8 or 2d10 as automatically producing more frequent natural extremes than 2d6. Natural Dire and Shine each occur on 1 in 36, 64, and 100 rolls respectively. Genre and dramatic stakes also depend on the situations, Macro Loop, and consequences. If unsure, begin with 2d6.
 
 For a custom Micro Loop, define when to roll, the dice, Tag effects, all outcome boundaries, treatment of extremes, and how the outcome changes the fiction. Try likely acts with no Tags and with several relevant Tags. Do not silently substitute a familiar game system.
 

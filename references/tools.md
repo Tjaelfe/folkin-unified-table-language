@@ -35,7 +35,7 @@ Each character starts at a maximum of 6 Health, displayed on a visible d6. The d
 
 Damage and its consequences follow the fiction, the act, and the outcome. The book rates incoming damage intensity from 1 to 6; a weapon's Note may specify a value where the frame uses one. Do not assign automatic damage merely for entering an Encounter.
 
-Protection only applies to relevant incoming harm. Add the relevant Reduction values and apply that total once. For an incoming damaging hit, at least 1 point gets through: `damage taken = max(1, incoming damage - applicable Reduction)`. This minimum does not create damage when no damaging event occurs. A Note called `Protection` is not automatically a defined Reduction value.
+Protection only applies to relevant incoming harm. Add the relevant Reduction values and apply that total once. For an incoming damaging hit, at least 1 point gets through: `damage taken = max(1, incoming damage - applicable Reduction)`. This minimum does not create damage when no damaging event occurs. Protection may be recorded under different names, such as `-Reduction: 2`, `-Physical Armor: 3`, or `-Fire Reduction: 3`. The fiction decides which sources apply to the incoming harm.
 
 Examples: incoming 3 against Reduction 3 causes 1 Health loss; incoming 6 against two applicable reductions of 1 and 2 causes 3 Health loss. Fire Reduction does not reduce acid damage.
 
